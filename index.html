@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gym Saint Giniez — Marseille</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">GSG<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#coaches">Coachs</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav">Nous rejoindre</a>
+      <button class="burger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about" class="mm-link">À propos</a></li>
+      <li><a href="#coaches" class="mm-link">Coachs</a></li>
+      <li><a href="#gallery" class="mm-link">Galerie</a></li>
+      <li><a href="#contact" class="mm-link">Contact</a></li>
+      <li><a href="#contact" class="btn-nav mm-link">Nous rejoindre</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-grid-lines"></div>
+    </div>
+    <div class="hero-content">
+
+      <h1 class="hero-title">
+        <span class="line line-1">GYM</span>
+        <span class="line line-2">SAINT</span>
+        <span class="line line-3">GINIEZ</span>
+      </h1>
+      <p class="hero-sub">Forge ton potentiel. Chaque jour.</p>
+      <div class="hero-ctas">
+        <a href="#about" class="btn-primary">Découvrir</a>
+        <a href="#coaches" class="btn-ghost">Nos coachs</a>
+      </div>
+    </div>
+    <div class="hero-stat-bar">
+      <div class="stat"><span class="stat-num" data-target="4">0</span><span class="stat-label">Coachs experts</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="200">0</span><span class="stat-label">Membres actifs</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-label">Années d'expérience</span></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="img-card img-card-1">
+            <div class="gym-photo gym-photo-1"></div>
+            <div class="img-tag">Zone Barbell</div>
+          </div>
+          <div class="img-card img-card-2">
+            <div class="gym-photo gym-photo-2"></div>
+            <div class="img-tag">Zone libre</div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-label">À propos</p>
+          <h2 class="section-title">Un espace conçu pour <em>performer</em></h2>
+          <p class="about-desc">Niché au cœur du 13e arrondissement de Marseille, le <strong>Gym Saint Giniez</strong> est bien plus qu'une salle de sport. C'est un environnement premium où équipements de pointe, ambiance immersive et coaching professionnel se rencontrent.</p>
+          <p class="about-desc">Que tu débutes ou que tu sois athlète confirmé, nos coachs t'accompagnent avec des programmes personnalisés pour que tu atteignes tes objectifs.</p>
+          <div class="about-perks">
+            <div class="perk"><div class="perk-icon">⚡</div><div><strong>Équipements premium</strong><br/><small>Barres Rogue, haltères, câbles, TRX…</small></div></div>
+            <div class="perk"><div class="perk-icon">🎯</div><div><strong>Coaching personnalisé</strong><br/><small>Suivi individuel & programmes sur mesure</small></div></div>
+            <div class="perk"><div class="perk-icon">📍</div><div><strong>Accès facile</strong><br/><small>488 av. de Mazargue, Marseille 13008</small></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COACHES -->
+  <section id="coaches">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">L'équipe</p>
+        <h2 class="section-title">Tes <em>coachs</em></h2>
+        <p class="section-sub">Des professionnels passionnés à ton service</p>
+      </div>
+      <div class="coaches-grid">
+
+        <div class="coach-card" data-index="0">
+          <div class="coach-photo-wrap">
+            <div class="coach-photo placeholder" data-name="A">
+              <span>A</span>
+            </div>
+            <div class="coach-num">01</div>
+          </div>
+          <div class="coach-info">
+            <h3 class="coach-name">Antho</h3>
+            <p class="coach-spec">Force & Conditionnement</p>
+            <p class="coach-bio">Spécialisé en musculation fonctionnelle et en force athlétique, Antho te pousse à dépasser tes limites avec méthode.</p>
+            <div class="coach-tags"><span>Powerlifting</span><span>Force</span><span>Nutrition</span></div>
+          </div>
+        </div>
+
+        <div class="coach-card" data-index="1">
+          <div class="coach-photo-wrap">
+            <div class="coach-photo placeholder" data-name="H">
+              <span>H</span>
+            </div>
+            <div class="coach-num">02</div>
+          </div>
+          <div class="coach-info">
+            <h3 class="coach-name">Hugo</h3>
+            <p class="coach-spec">Hypertrophie & Cardio</p>
+            <p class="coach-bio">Expert en développement musculaire et en perte de poids, Hugo construit des programmes qui transforment le corps en profondeur.</p>
+            <div class="coach-tags"><span>Bodybuilding</span><span>HIIT</span><span>Suivi</span></div>
+          </div>
+        </div>
+
+        <div class="coach-card" data-index="2">
+          <div class="coach-photo-wrap">
+            <div class="coach-photo placeholder" data-name="AL">
+              <span>AL</span>
+            </div>
+            <div class="coach-num">03</div>
+          </div>
+          <div class="coach-info">
+            <h3 class="coach-name">Alicia</h3>
+            <p class="coach-spec">Bien-être & Mobilité</p>
+            <p class="coach-bio">Passionnée par la performance globale, Alicia allie renforcement musculaire, mobilité et récupération pour des résultats durables.</p>
+            <div class="coach-tags"><span>Mobilité</span><span>Pilates</span><span>Cardio</span></div>
+          </div>
+        </div>
+
+        <div class="coach-card" data-index="3">
+          <div class="coach-photo-wrap">
+            <div class="coach-photo placeholder" data-name="D">
+              <span>D</span>
+            </div>
+            <div class="coach-num">04</div>
+          </div>
+          <div class="coach-info">
+            <h3 class="coach-name">Déborah</h3>
+            <p class="coach-spec">CrossFit & Endurance</p>
+            <p class="coach-bio">Coach certifiée CrossFit, Déborah dynamise tes séances avec des entraînements variés et intensifs qui révèlent ton plein potentiel.</p>
+            <div class="coach-tags"><span>CrossFit</span><span>Endurance</span><span>Coaching</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Galerie</p>
+        <h2 class="section-title">La <em>salle</em></h2>
+      </div>
+    </div>
+    <div class="gallery-strip">
+      <div class="gallery-item">
+        <div class="gym-photo gym-photo-1 fill"></div>
+        <div class="gallery-overlay"><span>Zone Barbell</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gym-photo gym-photo-2 fill"></div>
+        <div class="gallery-overlay"><span>Zone libre</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gym-photo gym-photo-1 fill" style="filter:brightness(0.8)"></div>
+        <div class="gallery-overlay"><span>Équipements</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gym-photo gym-photo-2 fill" style="filter:brightness(0.85)"></div>
+        <div class="gallery-overlay"><span>Haltères</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section id="cta-band">
+    <div class="cta-band-inner">
+      <div class="cta-band-text">
+        <h2>Prêt à changer de niveau ?</h2>
+        <p>Rejoins la communauté Gym Saint Giniez dès aujourd'hui.</p>
+      </div>
+      <a href="#contact" class="btn-primary btn-large">Commencer maintenant</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Contact</p>
+        <h2 class="section-title">Viens nous <em>voir</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-block">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Adresse</strong>
+              <p>488 avenue de Mazargue<br/>13008 Marseille</p>
+              <div class="map-links">
+                <a href="https://www.google.com/maps/search/?api=1&query=488+avenue+de+Mazargue+13008+Marseille" target="_blank" rel="noopener" class="map-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                  Google Maps
+                </a>
+                <a href="https://maps.apple.com/?q=488+avenue+de+Mazargue+13008+Marseille" target="_blank" rel="noopener" class="map-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                  Plans
+                </a>
+                <a href="https://waze.com/ul?q=488+avenue+de+Mazargue+13008+Marseille&navigate=yes" target="_blank" rel="noopener" class="map-btn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="10" r="4"/><path d="M12 2a8 8 0 018 8c0 5-8 12-8 12S4 15 4 10a8 8 0 018-8z"/></svg>
+                  Waze
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-block">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <strong>Horaires</strong>
+              <p>Lun – Ven : 6h – 21h<br/>Sam – Dim : 8h – 18h</p>
+            </div>
+          </div>
+          <div class="contact-block">
+            <div class="contact-icon">📱</div>
+            <div>
+              <strong>Réseaux</strong>
+              <p>@gymsaintginiez</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" " required />
+            <label for="name">Nom & Prénom</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" " required />
+            <label for="email">Email</label>
+          </div>
+          <div class="form-group">
+            <select id="subject">
+              <option value="" disabled selected>Objet</option>
+              <option>Abonnement</option>
+              <option>Séance d'essai</option>
+              <option>Coaching personnalisé</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="4" placeholder=" " required></textarea>
+            <label for="message">Message</label>
+          </div>
+          <button type="submit" class="btn-primary btn-full">Envoyer le message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo">GSG<em>.</em></span>
+          <p>Gym Saint Giniez<br/>488 av. de Mazargue, 13008 Marseille</p>
+        </div>
+        <div class="footer-links">
+          <a href="#about">À propos</a>
+          <a href="#coaches">Coachs</a>
+          <a href="#gallery">Galerie</a>
+          <a href="#contact">Contact</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="cgv.html">CGV</a>
+        </div>
+        <div class="footer-copy">
+          <p>&copy; 2025 Gym Saint Giniez. Tous droits réservés.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

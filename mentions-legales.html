@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentions Légales — Gym Saint Giniez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .legal-hero {
+      padding: 160px 0 80px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .legal-hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(56px, 8vw, 110px);
+      line-height: 1;
+      color: var(--white);
+      letter-spacing: 2px;
+    }
+    .legal-hero p {
+      margin-top: 16px;
+      font-size: 14px;
+      color: var(--mid);
+      letter-spacing: 1px;
+    }
+    .legal-body {
+      padding: 80px 0 120px;
+    }
+    .legal-body .container {
+      max-width: 800px;
+    }
+    .legal-article {
+      margin-bottom: 56px;
+      padding-bottom: 56px;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .legal-article:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+    .legal-article h2 {
+      font-family: var(--font-display);
+      font-size: 28px;
+      letter-spacing: 2px;
+      color: var(--white);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .legal-article h2::before {
+      content: '';
+      display: inline-block;
+      width: 3px;
+      height: 24px;
+      background: var(--red);
+      flex-shrink: 0;
+    }
+    .legal-article p,
+    .legal-article li {
+      font-size: 15px;
+      color: var(--mid);
+      line-height: 1.9;
+      font-weight: 300;
+      margin-bottom: 12px;
+    }
+    .legal-article ul {
+      list-style: none;
+      padding: 0;
+    }
+    .legal-article ul li::before {
+      content: '— ';
+      color: var(--gray);
+    }
+    .legal-article strong {
+      color: var(--light);
+      font-weight: 500;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--mid);
+      transition: color var(--transition);
+      margin-bottom: 48px;
+    }
+    .back-link:hover { color: var(--white); }
+    .back-link::before { content: '←'; }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar" class="scrolled">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">GSG<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html#about">À propos</a></li>
+        <li><a href="index.html#coaches">Coachs</a></li>
+        <li><a href="index.html#gallery">Galerie</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <a href="index.html#contact" class="btn-nav">Nous rejoindre</a>
+    </div>
+  </nav>
+
+  <div class="legal-hero">
+    <div class="container">
+      <a href="index.html" class="back-link">Retour au site</a>
+      <h1>Mentions<br/>Légales</h1>
+      <p>Dernière mise à jour : juin 2025</p>
+    </div>
+  </div>
+
+  <div class="legal-body">
+    <div class="container">
+
+      <div class="legal-article">
+        <h2>Éditeur du site</h2>
+        <p><strong>Raison sociale :</strong> Gym Saint Giniez</p>
+        <p><strong>Adresse :</strong> 488 avenue de Mazargue, 13008 Marseille, France</p>
+        <p><strong>Email :</strong> contact@gymsaintginiez.fr</p>
+        <p><strong>Forme juridique :</strong> Entreprise individuelle / SARL (à compléter)</p>
+        <p><strong>SIRET :</strong> à compléter</p>
+        <p><strong>Numéro TVA intracommunautaire :</strong> à compléter</p>
+        <p><strong>Directeur de la publication :</strong> à compléter</p>
+      </div>
+
+      <div class="legal-article">
+        <h2>Hébergement</h2>
+        <p>Ce site est hébergé par :</p>
+        <p><strong>Hébergeur :</strong> à compléter (ex. OVH, Vercel, Netlify…)</p>
+        <p><strong>Adresse :</strong> à compléter</p>
+      </div>
+
+      <div class="legal-article">
+        <h2>Propriété intellectuelle</h2>
+        <p>L'ensemble du contenu de ce site (textes, photographies, images, logotypes, graphiques) est la propriété exclusive de <strong>Gym Saint Giniez</strong> ou de ses partenaires, et est protégé par les lois françaises et internationales relatives à la propriété intellectuelle.</p>
+        <p>Toute reproduction, représentation, modification, publication ou adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite sauf autorisation écrite préalable de Gym Saint Giniez.</p>
+      </div>
+
+      <div class="legal-article">
+        <h2>Responsabilité</h2>
+        <p>Gym Saint Giniez s'efforce de fournir sur ce site des informations aussi précises que possible. Toutefois, il ne pourra être tenu responsable des omissions, inexactitudes et carences dans la mise à jour, qu'elles soient de son fait ou du fait des tiers partenaires qui lui fournissent ces informations.</p>
+        <p>Les informations présentes sur le site ne sont pas exhaustives. Elles sont données sous réserve de modifications apportées depuis leur mise en ligne.</p>
+      </div>
+
+      <div class="legal-article">
+        <h2>Protection des données personnelles</h2>
+        <p>Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés du 6 janvier 1978, vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression des données vous concernant.</p>
+        <p>Les données collectées via le formulaire de contact (nom, email, message) sont utilisées uniquement pour traiter votre demande et ne sont jamais transmises à des tiers.</p>
+        <p>Pour exercer vos droits, contactez-nous à : <strong>contact@gymsaintginiez.fr</strong></p>
+      </div>
+
+      <div class="legal-article">
+        <h2>Cookies</h2>
+        <p>Ce site n'utilise pas de cookies de traçage ou de publicité. Aucune donnée de navigation n'est collectée à des fins commerciales.</p>
+      </div>
+
+      <div class="legal-article">
+        <h2>Droit applicable</h2>
+        <p>Tout litige en relation avec l'utilisation du site est soumis au droit français. Il est fait attribution exclusive de juridiction aux tribunaux compétents de Marseille.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">GSG<em>.</em></a>
+          <p>Gym Saint Giniez<br/>488 av. de Mazargue, 13008 Marseille</p>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Accueil</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="cgv.html">CGV</a>
+        </div>
+        <div class="footer-copy">
+          <p>&copy; 2025 Gym Saint Giniez. Tous droits réservés.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
